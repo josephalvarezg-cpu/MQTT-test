@@ -5,3 +5,5 @@ ENV/
 pyvenv.cfg
 
 .vscode/
+
+.subscriber/log_errores.txt
